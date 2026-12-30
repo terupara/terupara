@@ -1,5 +1,8 @@
 hai u can call me teru ! I go by she/her :p
 
+ taken by my amazing husband :3
+ ( 05/5/26 ♡ 7 months ) 
+
 my little ♡ lovely family
 doki44/noir : pickle, rouge,caelii !
 
