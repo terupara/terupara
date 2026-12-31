@@ -1,3 +1,8 @@
+<br>
+
+![](https://komarev.com/ghpvc/?username=terupara&label=bunnies&style=flat&color=fde3ef)
+
+
 hai u can call me teru ! I go by she/her 🐰! 
 
  taken by my amazing husband :3 <br>
