@@ -6,7 +6,7 @@
 
 <div align="center">
  
-<img src="https://files.catbox.moe/l2eff8.png" width="200" align="left" alt="bunbaby" />
+<img src="https://files.catbox.moe/l2eff8.png" width="300" align="left" alt="bunbaby" />
 
 <br>
 
@@ -20,6 +20,8 @@ ${{\color{#fde3ef}{\textsf{her}}}}$
 <br clear="left"/>
 
 <br> 
+
+<div align="left">
 
  <br> taken by my amazing husband :3 <br>
  ( 05/5/26 ♡ 7 months ) 
