@@ -6,7 +6,7 @@
 
 <div align="center">
  
-<img src="https://files.catbox.moe/l2eff8.png" width="300" align="left" alt="bunbaby" />
+<img src="https://files.catbox.moe/l2eff8.png" width="250" align="left" alt="bunbaby" />
 
 <br>
 
