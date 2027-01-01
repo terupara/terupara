@@ -23,14 +23,14 @@ ${{\color{#fde3ef}{\textsf{her}}}}$
 
 <div align="left">
 
- <br> taken by my amazing husband :3 <br>
- ( 05/5/26 ♡ 7 months ) 
+ <br> ${{\color{#fde3ef}{\textsf{taken by my amazing husband :3}}}}$ <br>
+ ${{\color{#fde3ef}{\textsf{( 05/5/26 ♡ 7 months ) }}}}$
 
-my little ♡ lovely family <br>
-doki4/noir : pickle, rouge,caelii !
+${{\color{#fde3ef}{\textsf{my little ♡ lovely family}}}}$ <br>
+${{\color{#fde3ef}{\textsf{doki4/noir : pickle, rouge,caelii !}}}}$
 
-feel free to interact with me ! I love cuddles and hugs, I highly encourage if you spot me on docks ! ♡
+${{\color{#fde3ef}{\textsf{feel free to interact with me ! I love cuddles and hugs, I highly encourage if you spot me on docks ! ♡}}}}$
 
-please don't be too flirty if we js met :3, I can do them jokingly but only if we're both comfortable! ₍ᐢ ๑´×`๑ ᐢ₎
+${{\color{#fde3ef}{\textsf{please don't be too flirty if we js met :3, I can do them jokingly but only if we're both comfortable! ₍ᐢ ๑´×`๑ ᐢ₎}}}}$
 
-please also act normal, I may go along with your shenanigan it just means I'm too shy to say it aloud.
+${{\color{#fde3ef}{\textsf{please also act normal, I may go along with your shenanigan it just means I'm too shy to say it aloud.}}}}$
