@@ -1,5 +1,7 @@
 <br>
 
+<div align="center">
+
 ![](https://komarev.com/ghpvc/?username=terupara&label=bunnies&style=flat&color=fde3ef)
 
 <br>
