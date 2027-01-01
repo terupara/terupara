@@ -31,7 +31,7 @@ ${{\color{#fde3ef}{\textsf{her}}}}$
 ${{\color{#fde3ef}{\textsf{ my little ♡ lovely family }}}}$ <br>
 ${{\color{#fde3ef}{\textsf{ doki4/noir : pickle, rouge,caelii ! }}}}$
 
-${{\color{#fde3ef}{\textsf{feel free to interact with me ! }}}}$I love ${{\color{#fde3ef}{\textsf{cuddles and hugs, I highly encourage if you}}}}$ ${{\color{#fde3ef}{\textsf{spot me on docks ! ♡}}}}$
+${{\color{#fde3ef}{\textsf{feel free to interact with me ! }}}}$ ${{\color{#fde3ef}{\textsf{I love}}}}$ ${{\color{#fde3ef}{\textsf{cuddles and hugs, I highly encourage if you}}}}$ ${{\color{#fde3ef}{\textsf{spot me on docks ! ♡}}}}$
 
 ${{\color{#fde3ef}{\textsf{ please don't be too flirty if we js}}}}$ ${{\color{#fde3ef}{\textsf{met :3, I can do them jokingly but only}}}}$ ${{\color{#fde3ef}{\textsf{if we're both comfortable! ₍ᐢ ๑´×`๑ ᐢ₎ }}}}$
 
