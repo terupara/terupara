@@ -2,8 +2,18 @@
 
 ![](https://komarev.com/ghpvc/?username=terupara&label=bunnies&style=flat&color=fde3ef)
 
+<br>
 
-hai u can call me teru ! I go by she/her 🐰! 
+<div align="center">
+ 
+<img src="https://files.catbox.moe/l2eff8.png" width="150" align="left" alt="bunbaby" />
+${{\color{#fde3ef}{\textsf{teru}}}}$
+${{\color{#fde3ef}{\textsf{she ♡}}}}$ ${{\color{#fde3ef}{\textsf{her}}}}$
+
+
+<br clear="right"/>
+
+<br> 
 
  taken by my amazing husband :3 <br>
  ( 05/5/26 ♡ 7 months ) 
