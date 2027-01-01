@@ -35,4 +35,4 @@ ${{\color{#fde3ef}{\textsf{feel free to interact with me ! }}}}$ ${{\color{#fde3
 
 ${{\color{#fde3ef}{\textsf{ please don't be too flirty if we js}}}}$ ${{\color{#fde3ef}{\textsf{met :3, I can do them jokingly but only}}}}$ ${{\color{#fde3ef}{\textsf{if we're both comfortable! ₍ᐢ ๑´×`๑ ᐢ₎ }}}}$
 
-${{\color{#fde3ef}{\textsf{ please also act normal,}}}}$ ${{\color{#fde3ef}{\textsf{I may go along with your}}}}$ ${{\color{#fde3ef}{\textsf{shenanigan it just means I'm too shy to say it aloud. }}}}$
+${{\color{#fde3ef}{\textsf{ please also act normal,}}}}$ ${{\color{#fde3ef}{\textsf{I may go along with your}}}}$ ${{\color{#fde3ef}{\textsf{shenanigan it just means I'm too shy}}}}$ ${{\color{#fde3ef}{\textsf{to say it aloud. }}}}$
