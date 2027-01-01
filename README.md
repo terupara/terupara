@@ -6,7 +6,9 @@
 
 <div align="center">
  
-<img src="https://files.catbox.moe/l2eff8.png" width="150" align="left" alt="bunbaby" />
+<img src="https://files.catbox.moe/l2eff8.png" width="200" align="left" alt="bunbaby" />
+
+<br>
 
 ${{\color{#fde3ef}{\textsf{teru}}}}$
 
